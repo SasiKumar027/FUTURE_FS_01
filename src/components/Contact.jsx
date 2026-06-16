@@ -114,7 +114,7 @@ export default function Contact() {
                 name="name"
                 value={fields.name}
                 onChange={handleChange}
-                placeholder="John Doe"
+                placeholder="Sasi Kumar"
                 disabled={loading}
               />
             </div>
@@ -125,7 +125,7 @@ export default function Contact() {
                 type="email"
                 value={fields.email}
                 onChange={handleChange}
-                placeholder="john@example.com"
+                placeholder="sasi1108@example.com"
                 disabled={loading}
               />
             </div>
